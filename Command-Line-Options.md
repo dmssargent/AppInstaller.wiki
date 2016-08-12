@@ -1,5 +1,3 @@
-# Command Line Options
-
 ## --force, -f	
 Removes any existing application and wipes any associated application data for that application, before installing.
 
