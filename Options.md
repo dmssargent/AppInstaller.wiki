@@ -1,4 +1,3 @@
-# Options
 *Not to be confused with command line options which are [here](https://github.com/dmssargent/AppInstaller/wiki/Command-Line-Options)*
 
 ## Force
